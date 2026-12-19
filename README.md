@@ -3,8 +3,12 @@
 **Challenge ID:** FIN04 — Guided Golden-Hour Fraud Reporting Assistant (DECODEP HACKDAY 2.0)  
 **Domain:** FinTech for Social Good  
 **One-line pitch:** A guided assistant that helps first-time digital payment users organise fraud details in the critical first hour and produce a clean, copy-ready report for official channels.
+
+
 **Ppt:** https://docs.google.com/presentation/d/1H_DP8bLQhuXTKG-TNcGpqx3SbmBvP9Fe/edit?usp=sharing&ouid=105708458637024142287&rtpof=true&sd=true
-**LIVE project:**https://deepuroar.github.io/GoldenHour-Assistant/
+
+
+**LIVE project:** https://deepuroar.github.io/GoldenHour-Assistant/
 
 
 ---
